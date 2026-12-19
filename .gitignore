@@ -52,3 +52,5 @@ legacy/
 
 # MCP
 .serena/cache/
+!.env.example
+node_modules/
