@@ -17,6 +17,7 @@ A collection of lightweight system tray utilities for Ubuntu/Linux. Each app is 
 | [**uBDISK**](#ubdisk) | Disk I/O bandwidth monitor | `/proc/diskstats` |
 | [**uBNET**](#ubnet) | Network bandwidth monitor | `/proc/net/dev` |
 | [**uBRES**](#ubres) | Display resolution switcher | `xrandr` |
+| [**uBSYS**](#ubsys) | GPU & RAM usage monitor (nvtop-style) | `nvidia-smi`, `/proc/meminfo` |
 | [**uBTEMP**](#ubtemp) | Hardware temperature monitor | `lm-sensors` |
 | [**uBTIME**](#ubtime) | World clock & timezones | `zoneinfo` |
 | [**uBWEAT**](#ubweat) | Weather display | `wttr.in` |
